@@ -8,7 +8,7 @@ import pandas as pd
 import time
 
 # Read the input image car_2.jpg using OpenCV:
-img = cv2.imread('car_2.jpg')
+img = cv2.imread('car_1.jpeg')
 
 # Resize the image to a width of 500 pixels using imutils:
 img = imutils.resize(img, width=500)
